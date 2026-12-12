@@ -6,7 +6,7 @@ plugins {
 
 yuzono {
     name = "Anime Ninja"
-    versionCode = 69
+    versionCode = 70
     contentWarning = ContentWarning.MIXED
     libVersion = "16"
     theme = "dooplay"
